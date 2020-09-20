@@ -13,3 +13,4 @@
 * [Directory Navigation Using the pushd and popd Commands](https://www.baeldung.com/linux/pushd-popd)
 * [Using sed to Replace a Multi-line String](https://www.baeldung.com/linux/sed-replace-multi-line-string)
 * [Introduction to the Domain Name System](https://www.baeldung.com/cs/dns-intro)
+* [Using Leaf Count to Find Total Number of Nodes in a Full K-Ary Tree](https://www.baeldung.com/cs/kary-tree-leaf-count)
