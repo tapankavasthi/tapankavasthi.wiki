@@ -14,3 +14,10 @@
 * [Using sed to Replace a Multi-line String](https://www.baeldung.com/linux/sed-replace-multi-line-string)
 * [Introduction to the Domain Name System](https://www.baeldung.com/cs/dns-intro)
 * [Using Leaf Count to Find Total Number of Nodes in a Full K-Ary Tree](https://www.baeldung.com/cs/kary-tree-leaf-count)
+* [Generate random numbers in Linux](https://www.baeldung.com/linux/random-numbers)
+* [Data Modeling with Apache Kafka](https://www.baeldung.com/apache-kafka-data-modeling)
+* [Improvement - Use shouldNotFilter](https://www.baeldung.com/spring-exclude-filter)
+* [Configuring Message Retention Period in Apache Kafka](https://www.baeldung.com/kafka-message-retention)"
+* [Guide to Purging an Apache Kafka Topic](https://www.baeldung.com/kafka-purge-topic)
+* [Guide to Setting up Apache Kafka Using Docker](https://www.baeldung.com/ops/kafka-docker-setup)
+* [Redirect output to a file and stdout](https://www.baeldung.com/linux/redirect-process-output)
