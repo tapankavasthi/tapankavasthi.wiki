@@ -17,7 +17,7 @@
 * [Generate random numbers in Linux](https://www.baeldung.com/linux/random-numbers)
 * [Data Modeling with Apache Kafka](https://www.baeldung.com/apache-kafka-data-modeling)
 * [Improvement - Use shouldNotFilter](https://www.baeldung.com/spring-exclude-filter)
-* [Configuring Message Retention Period in Apache Kafka](https://www.baeldung.com/kafka-message-retention)"
+* [Configuring Message Retention Period in Apache Kafka](https://www.baeldung.com/kafka-message-retention)
 * [Guide to Purging an Apache Kafka Topic](https://www.baeldung.com/kafka-purge-topic)
 * [Guide to Setting up Apache Kafka Using Docker](https://www.baeldung.com/ops/kafka-docker-setup)
 * [Redirect output to a file and stdout](https://www.baeldung.com/linux/redirect-process-output)
